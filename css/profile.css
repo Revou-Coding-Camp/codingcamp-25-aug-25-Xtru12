@@ -1,0 +1,194 @@
+/* navbar dan footer sama dengan index.css */
+/* main */
+main {
+  padding: 80px 0px 20px;
+}
+
+.main-judul {
+  margin: 10px 0px 30px;
+  line-height: 1.8em;
+}
+
+.main-judul h1 {
+  text-align: left;
+}
+
+.main-isi {
+  display: flex;
+  flex-direction: column;
+}
+
+.main-foto {
+  text-align: center;
+}
+
+.main-foto img {
+  border-radius: 25px;
+  margin-bottom: 10px;
+  width: 300px;       /* atur ukuran tetap */
+  height: auto;       /* biar proporsi tidak rusak */
+  max-width: 100%;    /* biar responsif di layar kecil */
+}
+
+.main-foto span {
+  font-size: 14px;
+}
+
+.profile-section {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 30px;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+.profile-section h1 {
+  font-size: 26px;
+  margin-bottom: 10px;
+  color: #2563eb;
+}
+
+.profile-section h2 {
+  font-size: 18px;
+  margin-bottom: 20px;
+  font-weight: normal;
+  color: #475569;
+}
+
+.profile-section p {
+   margin-bottom: 15px;
+}
+
+.skills {
+  margin: 30px 0;
+  padding: 20px;
+  background: linear-gradient(135deg, #f0f9ff, #e0f2fe);
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+.skills h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 15px;
+  position: relative;
+}
+
+.skills h3::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: #2563eb;
+  margin-top: 6px;
+  border-radius: 2px;
+}
+
+.skills ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skills ul li {
+  background: #2563eb;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 10px 16px;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+  cursor: default;
+  box-shadow: 0 4px 12px rgba(37,99,235,0.25);
+}
+
+.skills ul li:hover {
+  background: #1e40af;
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 0 6px 18px rgba(30,64,175,0.35);
+}
+
+.portfolio {
+  margin-top: 30px;
+}
+    
+.portfolio a {
+  display: inline-block;
+  text-decoration: none;
+  background: #2563eb;
+  color: #fff;
+  padding: 12px 22px;
+  border-radius: 10px;
+  transition: 0.3s ease;
+}
+
+.portfolio a:hover {
+  background: #1e40af;
+}
+
+.main-about {
+  padding: 30px 150px;
+  text-align: justify;
+  line-height: 1.5em;
+}
+.main-about p {
+  font-family: sans-serif;
+  margin-bottom: 10px;
+  font-weight: 100;
+}
+
+/* footer */
+footer {
+  height: 78px;
+  line-height: 60px;
+  border-top: 2px solid black;
+  font-size: 13px;
+  font-style: italic;
+  background-color: #fff;
+}
+footer .container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 10px 20px;
+}
+
+.footer-sosmed {
+  margin-top: 7px;
+}
+.footer-sosmed a {
+  margin: 0 15px;
+}
+.footer-sosmed a i:hover {
+  font-size: 30px;
+}
+footer .footer-program {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 1.1em;
+}
+
+/* responsive mobile */
+@media only screen and (max-width: 600px) {
+  main {
+    padding: 20px 0px 20px;
+    font-size: 12px;
+  }
+  .main-judul h1 {
+    font-size: 18px;
+  }
+  .main-foto span {
+    font-size: 11px;
+  }
+  .main-about {
+    padding: 20px 5%;
+  }
+
+  footer {
+    position: relative;
+  }
+}
